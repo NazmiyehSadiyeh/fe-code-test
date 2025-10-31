@@ -1,0 +1,67 @@
+.detailContainer {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: #f8f8f8;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .pokemonName {
+    text-transform: capitalize;
+  }
+  
+  .pokemonImage {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .section {
+    margin-top: 15px;
+  }
+  
+  .typeBadge, .abilityBadge {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 4px;
+    text-transform: capitalize;
+  }
+  
+  .typeBadge {
+    background-color: #eee;
+  }
+  
+  .abilityBadge {
+    background-color: #ddd;
+  }
+  
+  .movesContainer {
+    margin-top: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    text-align: left;
+  }
+  
+  .backLink {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    margin-top: 20px;
+  }
+  
+  .showMovesButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  

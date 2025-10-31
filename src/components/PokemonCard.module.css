@@ -1,0 +1,12 @@
+.card {
+    padding: 5px 10px;
+    border-bottom: 1px solid #ddd;
+    font-family: sans-serif;
+  }
+  
+  .link {
+    text-decoration: none;
+    color: #007bff;
+    text-transform: capitalize;
+  }
+  
